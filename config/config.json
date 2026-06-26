@@ -1,0 +1,40 @@
+{
+  "window": {
+    "size_seconds": 600,
+    "report_step_seconds": 60,
+    "top_k": 5,
+    "min_word_length": 2
+  },
+  "preprocessing": {
+    "pos_filter_mode": "blacklist",
+    "allowed_pos_prefixes": ["n", "v", "i", "l", "eng"],
+    "blocked_pos_tags": ["w", "m", "mq", "t", "f", "s", "p", "c", "u", "y", "o", "ul", "zg", "uj", "ug", "ud"],
+    "sensitive_words_file": "config/sensitive_words.txt",
+    "filter_single_chars": true,
+    "filter_pure_numbers": true
+  },
+  "dictionary": {
+    "dict_dir": "dict"
+  },
+  "server": {
+    "port": 9580,
+    "host": "0.0.0.0"
+  },
+  "persistence": {
+    "backend": "json",
+    "snapshot_dir": "data/snapshots",
+    "auto_snapshot_interval_minutes": 5,
+    "max_snapshots": 1440
+  },
+  "trend": {
+    "enabled": true,
+    "history_bucket_seconds": 60,
+    "max_history_buckets": 1440,
+    "rising_threshold": 0.5,
+    "falling_threshold": -0.3
+  },
+  "logging": {
+    "level": "info",
+    "console": true
+  }
+}

@@ -21,7 +21,7 @@
     "trend-analysis",
     "sliding-window"
   ],
-  "author": "陆森森",
+  "author": "",
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
